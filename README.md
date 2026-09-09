@@ -14,7 +14,7 @@
 
 ### More open source
 
-* [**parajax**](https://github.com/gerlero/parajax) — Automatic parallelization · `JAX` `Python`
+* [**parajax**](https://github.com/gerlero/parajax) — Automatic vectorization and parallelization · `JAX` `Python`
 * [**parametrix**](https://github.com/gerlero/parametrix) — Computed parameters · `JAX` `Python`
 * [**multicollections**](https://github.com/gerlero/multicollections) — Generic multidicts · `Python`
 * [**PCHIPInterpolation.jl**](https://github.com/gerlero/PCHIPInterpolation.jl) — Monotonic cubic interpolation · `Julia`
