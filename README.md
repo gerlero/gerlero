@@ -6,6 +6,7 @@
 * 🖥️ [**openfoam-app**](https://github.com/gerlero/openfoam-app) — Native OpenFOAM for macOS
 * 📦 [**styro**](https://github.com/gerlero/styro) — The package manager for OpenFOAM
 * 🎯 [**mutax**](https://github.com/gerlero/mutax) — Differential evolution optimization in JAX
+* 🫙 [**caj**](https://github.com/gerlero/caj) — Persistent caching of JAX function results
 * 📈 [**radiax**](https://github.com/lmmp-puc-rio/radiax) — Analytic polynomial roots with JAX
 * 🪄 [**jaxify**](https://github.com/gerlero/jaxify) — Write Python. Run JAX. *(experimental)*
 * ⚛️ **_Fronts_ collection** — Nonlinear diffusion with [**SciPy**](https://github.com/gerlero/fronts), [**JAX**](https://github.com/gerlero/frontx), or [**Julia**](https://github.com/gerlero/Fronts.jl)
